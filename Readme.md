@@ -6,7 +6,7 @@ Unique DAP is an ESP32-S3-based portable audio player built using a dedicated hi
   <img src="RENDERS'n'Images/HOME4.png" alt="Three-quarter render of the Unique DAP enclosure" width="800">
 </p>
 
-## Project at a glance
+## Project First look
 
 - **Controller:** Espressif ESP32-S3 module
 - **Audio:** ESS ES9038Q2M DAC and MAX97220A headphone amplifier
