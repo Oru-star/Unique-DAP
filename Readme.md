@@ -1,6 +1,6 @@
 # Unique DAP
 
-Unique DAP is an ESP32-S3-based portable audio player built around a dedicated high-performance audio DAC and headphone amplifier. It uses a Sharp reflective memory display rather than a conventional backlit LCD, removable microSD storage, and two rotary encoders for navigation. Charging is provided through a USB Type-C port.
+Unique DAP is an ESP32-S3-based portable audio player built using a dedicated high-performance audio DAC and headphone amplifier. It uses a Sharp reflective memory display rather than a conventional backlit LCD, removable microSD storage, and two rotary encoders for navigation. Charging is provided through a USB Type-C port.
 
 <p align="center">
   <img src="RENDERS'n'Images/HOME4.png" alt="Three-quarter render of the Unique DAP enclosure" width="800">
@@ -53,19 +53,6 @@ Unique DAP is an ESP32-S3-based portable audio player built around a dedicated h
 
 ## Bill of materials
 
-**The complete BOM is [`Bom.csv`](./Bom.csv).** It includes all 38 BOM entries, MPNs/candidates, manufacturer references, purchase links, INR/USD unit prices, extended prices, price classification and engineering notes.
-
-- **BOM lines with numeric prices or budget allowances:** 38 of 38
-- **Budgetary estimates (not supplier quotes):** 4
-- **Lines still requiring a quote:** 0
-- **Current priced/estimated subtotal:** ₹12,892.44 / $137.32
-- **FX reference:** 1 USD = ₹93.8516
-
-> **Pricing caveat:** The subtotal includes supplier/list-price references and clearly marked budgetary estimates. It is not a final landed cost. Reconfirm all prices, stock, taxes, shipping, customs and reeling fees at checkout. PCB fabrication, assembly, stencil and tools are excluded.
-
-### Detailed component pricing and purchase links
-
-Links below were refreshed. Direct manufacturer/distributor product pages are used where available; otherwise the link opens an exact-MPN supplier search. Search results do not guarantee stock or orderability.
 
 | Category | RefDes | Qty | Manufacturer / MPN | Manufacturer reference | Purchase link | Unit INR | Unit USD | Extended INR | Extended USD | Price class | Design status |
 |---|---|---:|---|---|---|---:|---:|---:|---:|---|---|
@@ -108,31 +95,8 @@ Links below were refreshed. Direct manufacturer/distributor product pages are us
 | microSD card socket | J6 | 1 | `DM3AT-SF-PEJM5` | [Manufacturer / datasheet](https://www.hirose.com/product/document?clcode=CL0609-0031-0-00&documenttype=Drawing&lang=en) | [Supplier / lookup](https://www.digikey.in/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565) | ₹339.20 | $3.61 | ₹339.20 | $3.61 | PRICE REFERENCE — reconfirm checkout | VERIFY |
 | Storage media | SD1 (off-board) | 1 | `SDSQUAB-128G-GN6MN` | [Manufacturer / datasheet](https://www.westerndigital.com/products/memory-cards/sandisk-ultra-uhs-i-microsd) | [Supplier / lookup](https://indiastore-stage.westerndigital.com/store/sdsquab-128g-gn6mn.html) | ₹909.00 | $9.69 | ₹909.00 | $9.69 | PRICE REFERENCE — reconfirm checkout | VERIFY |
 
-### Link verification note
 
-Direct DigiKey and Mouser product pages were substituted for several generic or stale search links. For parts without a confirmed exact product page, the purchase link opens a supplier search for the exact MPN; verify the result and suffix before ordering.
-
-## Engineering review — unresolved approvals
-
-**A numeric price, supplier link or footprint match does not constitute engineering approval.** The following checks remain mandatory before fabrication:
-
-- **Power inductors L1/L2/L3:** Match each inductor to the actual converter topology, switching frequency, inductance range, peak and RMS current, saturation criterion, DCR loss, thermal rise, footprint and layout. For L2, the Coilcraft XFL4020 1.5 µH series data gives 15.8 mΩ maximum DCR, 4.1 A Isat at 10% inductance drop and 6.7 A Irms at 20°C rise. Compare against the calculated worst-case peak current, not just the converter's headline output current.
-- **Battery BAT1:** Robu lists WLY104050 3.7 V, 2500 mAh at ₹600. This is a price reference only. Obtain the cell datasheet and verify dimensions, protection PCM, maximum charge voltage/current, continuous discharge current, NTC/temperature-sense requirements, lead connector and polarity. Keep HOLD until these are confirmed.
-- **Battery connector J2:** Samtec TSW-102 is an unpolarized header. Prefer a keyed, locking connector matched to the battery harness; verify polarity and contact current. Do not approve an unkeyed battery connector without a deliberate safety review.
-- **Capacitors C15,C22,C36-C39:** The ₹5/pc allowance for the 4.7 µF Murata candidate is a budget estimate, not a quote. Verify exact MPN and lifecycle, voltage rating, dielectric and effective capacitance at the actual DC bias.
-- **Capacitor C11:** The ₹3/pc allowance for the 47 nF candidate is a budget estimate. Verify exact MPN, voltage rating, dielectric, tolerance and package against the circuit requirement.
-- **Resistors R5/R8:** The ₹3/pc allowance is a budget estimate. Exact Yageo MPN RC0805FR-07260RL was not confirmed in distributor search. Verify the intended 260 Ω value and exact orderable code.
-- **Resistor R12:** The ₹3/pc allowance is a budget estimate. Exact Yageo MPN RC0805FR-07900KL was not confirmed. Verify that 900 kΩ is intentional and confirm the exact orderable code; do not silently change it to 909 kΩ or 910 kΩ.
-- **Oscillator Y1:** Confirm the 40 MHz oscillator against ES9038Q2M MCLK requirements and the full 44.1 kHz / 48 kHz audio clock plan before ordering.
-- **Rotary encoders SW2/SW3:** EC11E15204A3 is a candidate without a push switch. Select a correct push-switch variant or add separate tact switches.
-- **Control switches:** Copal CHS-01A is a slide switch, not a momentary pushbutton. Resolve symbol, footprint and actual user-interface function.
-- **Capacitors C3-C6:** 22 µF, 6.3 V, 0603 MLCCs need effective-capacitance/DC-bias derating checks, especially on a 5 V rail.
-- **Capacitor C2 group:** Confirm lifecycle status of the proposed 100 nF Murata part and choose an active replacement if obsolete.
-- **Display DISP1:** Verify Sharp LS032B7DD02 full power rails, logic levels, FPC pinout, flex thickness and contact orientation against the exact panel documentation.
-- **microSD J6:** Verify Hirose DM3AT-SF-PEJM5 pad mapping, shield pads and mechanical dimensions against the manufacturer drawing. Card-detect contacts may remain unconnected if unused.
-- **USB-C J1:** Verify receptacle footprint, shell stakes, CC configuration, VBUS path, ESD protection and port role against the intended charge/data architecture.
-
-## Assembly and bring-up
+## Assembly
 
 1. **Prepare parts:** Check exact MPN, package, footprint, pinout, ratings, lifecycle and availability. Do not substitute solely on nominal value.
 2. **Review fabrication outputs:** Inspect the schematic, PCB, design-rule results, drill files, copper, solder mask, silkscreen and board outline. Independently inspect Gerbers before ordering.
@@ -144,19 +108,3 @@ Direct DigiKey and Mouser product pages were substituted for several generic or 
 8. **Install storage:** Use a compatible 128 GB microSDXC card. Firmware must support the selected filesystem; many 128 GB cards ship exFAT-formatted.
 9. **Connect battery:** Only after battery polarity, protection, charger configuration, charge current and temperature sensing are verified against the cell datasheet.
 10. **Functional validation:** Test display refresh, encoder direction/debounce, buttons, microSD read/write, USB-C operation, audio sample rates, headphone output and thermal performance.
-
-## Firmware and storage notes
-
-- The ESP32-S3 firmware must initialize the display, controls, microSD interface, audio pipeline, DAC and headphone amplifier.
-- A 128 GB microSDXC card is commonly supplied as exFAT. Firmware must include compatible filesystem support or a documented reformat procedure.
-- The microSD card is removable music/data storage; do not claim it is pre-flashed with firmware unless a specific image and flashing procedure are supplied. ESP32-S3 boot firmware normally resides in module flash.
-
-## Project status
-
-This is an actively developed hardware project. Prices and links are procurement references, not guarantees of stock, compatibility or production readiness. Electrical performance, power integrity, audio performance, thermal behaviour and enclosure fit require validation on the assembled hardware.
-
-**Fabrication status: NOT APPROVED by this README/BOM alone.** Resolve all HOLD/VERIFY items, complete schematic and PCB review, and validate the Gerbers before ordering.
-
-## License
-
-Add the project license and any required third-party hardware/documentation attribution.
