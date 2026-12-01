@@ -15,15 +15,8 @@ Unique DAP is an ESP32-S3-based portable audio player built using a dedicated hi
 - **Controls:** Two rotary encoders and tactile/slide controls (final switch variants still under verification)
 - **Design files:** KiCad schematic and PCB, Gerbers, and printable enclosure parts
 
-## Repository contents
-
-| Resource | Description |
-|---|---|
-| [KiCad PCB](<DAP'S PCB/DAP'S PCB.kicad_pcb>) | Main board layout |
-| [KiCad schematic](<DAP'S PCB/DAP'S PCB.kicad_sch>) | Main circuit schematic |
-| [Gerber files](<DAP'S PCB/Gerbers/>) | PCB manufacturing outputs |
-| [Printable enclosure parts](<steps/Stl for prints/>) | 3D-printable enclosure parts |
-| [Full BOM with INR/USD prices and links](./Bom.csv) | Complete component register with supplier links, manufacturer references, price class and engineering notes |
+## Motivation behind project
+I always wanted to own a personal high res music player as im kinda a audiophile and i own couple of the high res iem's to but to drive them , i didnt have any special device do drive those iem's and unlock their full potential so i made this , unlike the traditional music player i wanted it to be unique and outstanding so i decided to use the monochrome display in it rather than any colored tft display!! 
 
 ## Project images
 
