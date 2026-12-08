@@ -87,6 +87,7 @@ I always wanted to own a personal high res music player as im kinda a audiophile
 | Battery (off-board) | BAT1 (not a PCB footprint) | 1 | `WLY104050 — exact supplier/lead configuration TBD` | [Manufacturer / datasheet](https://robu.in/product-category/single-cell-micro-lipo-battery/) | [Supplier / lookup](https://robu.in/product-category/single-cell-micro-lipo-battery/) | ₹600.00 | $6.39 | ₹600.00 | $6.39 | INDIA LISTING — reconfirm checkout | HOLD |
 | microSD card socket | J6 | 1 | `DM3AT-SF-PEJM5` | [Manufacturer / datasheet](https://www.hirose.com/product/document?clcode=CL0609-0031-0-00&documenttype=Drawing&lang=en) | [Supplier / lookup](https://www.digikey.in/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565) | ₹339.20 | $3.61 | ₹339.20 | $3.61 | PRICE REFERENCE — reconfirm checkout | VERIFY |
 | Storage media | SD1 (off-board) | 1 | `SDSQUAB-128G-GN6MN` | [Manufacturer / datasheet](https://www.westerndigital.com/products/memory-cards/sandisk-ultra-uhs-i-microsd) | [Supplier / lookup](https://indiastore-stage.westerndigital.com/store/sdsquab-128g-gn6mn.html) | ₹909.00 | $9.69 | ₹909.00 | $9.69 | PRICE REFERENCE — reconfirm checkout | VERIFY |
+| **TOTAL PROJECT BOM COST** | — | — | — | — | — | — | — | **₹12,892.44** | **$137.32** | Includes listed estimates; reconfirm prices | — |
 
 
 ## Assembly
