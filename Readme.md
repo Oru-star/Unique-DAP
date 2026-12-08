@@ -92,9 +92,13 @@ I always wanted to own a personal high res music player as im kinda a audiophile
 
 ## Assembly
 
-1. **Prepare parts:** gather all the require parts from the bom list mentioned above!!
-2. **Get PCB manufactured :** Download the gerber files from the PCB folder
-3. **Inspect the PCB:** Check for damage, opens, shorts, solder-mask defects and connector alignment.
-6. **Solder Components :**Take the reference of the pcb files from the folder and connect each component accordingly.
-7. **Install display:** Confirm flex orientation, pinout and then properly connect the display to the fpc connector..
-8. **storage:** In the SD-card first flash the firmware from the repo and put it in the Micro sd card slot.
+1. **Prepare parts:** Check exact MPN, package, footprint, pinout, ratings, lifecycle and availability. Do not substitute solely on nominal value.
+2. **Review fabrication outputs:** Inspect the schematic, PCB, design-rule results, drill files, copper, solder mask, silkscreen and board outline. Independently inspect Gerbers before ordering.
+3. **Inspect the bare PCB:** Check board damage, opens, shorts, solder-mask defects, drill sizes and connector alignment.
+4. **Populate the PCB:** Use the assembly drawing and BOM. Apply solder paste with a stencil, place SMD parts, reflow to an appropriate profile, then install through-hole parts. Inspect fine-pitch ICs and connectors under magnification.
+5. **Unpowered checks:** Measure resistance from every power rail to ground, verify polarity, inspect for solder bridges and confirm connector pin mapping.
+6. **First power-up:** Use a current-limited bench supply rather than the Li-Po battery. Verify regulator outputs, startup sequencing, ripple, current draw and thermal behaviour before connecting the battery.
+7. **Install display:** Confirm Sharp LS032B7DD02 flex orientation, pinout and supply rails. Never hot-plug the FPC.
+8. **Install storage:** Use a compatible 128 GB microSDXC card. Firmware must support the selected filesystem; many 128 GB cards ship exFAT-formatted.
+9. **Connect battery:** Only after battery polarity, protection, charger configuration, charge current and temperature sensing are verified against the cell datasheet.
+10. **Functional validation:** Test display refresh, encoder direction/debounce, buttons, microSD read/write, USB-C operation, audio sample rates, headphone output and thermal performance.
