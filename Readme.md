@@ -3,17 +3,17 @@
 Unique DAP is an ESP32-S3-based portable audio player built using a dedicated high-performance audio DAC and headphone amplifier. It uses a Sharp reflective memory display rather than a conventional backlit LCD, removable microSD storage, and two rotary encoders for navigation. Charging is provided through a USB Type-C port.
 
 <p align="center">
-  <img src="RENDERS'n'Images/HOME4.png" alt="Three-quarter render of the Unique DAP enclosure" width="800">
+  <img src="Images/HOME4.png" alt="Three-quarter render of the Unique DAP enclosure" width="800">
 </p>
 
-## Features 
+## Project First look
 
-- **MCU:** Espressif ESP32-S3
+- **Controller:** Espressif ESP32-S3 module
 - **Audio:** ESS ES9038Q2M DAC and MAX97220A headphone amplifier
 - **Display:** Sharp LS032B7DD02, 3.16-inch reflective memory LCD
--**Battery:** 2000 mah li-ion battery
-- **Controls:** Two rotary encoders and tactile/slide.
-
+- **Storage:** Removable microSDXC card; 128 GB target capacity
+- **Controls:** Two rotary encoders and tactile/slide controls (final switch variants still under verification)
+- **Design files:** KiCad schematic and PCB, Gerbers, and printable enclosure parts
 
 ## Motivation behind project
 I always wanted to own a personal high res music player as im kinda a audiophile and i own couple of the high res iem's to but to drive them , i didnt have any special device do drive those iem's and unlock their full potential so i made this , unlike the traditional music player i wanted it to be unique and outstanding so i decided to use the monochrome display in it rather than any colored tft display!! 
@@ -23,24 +23,24 @@ I always wanted to own a personal high res music player as im kinda a audiophile
 ### Enclosure
 
 <p align="center">
-  <img src="RENDERS'n'Images/TOP.png" alt="Top view of the DAP enclosure and display" width="700">
+  <img src="Images/TOP.png" alt="Top view of the DAP enclosure and display" width="700">
 </p>
 <p align="center"><em>Top view</em></p>
 
 <p align="center">
-  <img src="RENDERS'n'Images/SIDE-VIEW.PNG" alt="Front side view showing the USB-C port and controls" width="700">
+  <img src="Images/SIDE-VIEW.PNG" alt="Front side view showing the USB-C port and controls" width="700">
 </p>
 <p align="center"><em>Front side view</em></p>
 
 ### PCB
 
 <p align="center">
-  <img src="RENDERS'n'Images/Pcb-Top.png" alt="Top view of the DAP PCB layout" width="600">
+  <img src="Images/Pcb-Top.png" alt="Top view of the DAP PCB layout" width="600">
 </p>
 <p align="center"><em>PCB top view</em></p>
 
 <p align="center">
-  <img src="RENDERS'n'Images/Pcb-sideview.png" alt="Side view of the DAP PCB assembly" width="800">
+  <img src="Images/Pcb-sideview.png" alt="Side view of the DAP PCB assembly" width="800">
 </p>
 <p align="center"><em>PCB side view</em></p>
 
